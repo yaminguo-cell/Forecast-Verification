@@ -1,1 +1,1 @@
-"""Forecast verification tools."""
+"""Reusable forecast verification helpers."""
